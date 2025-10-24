@@ -4,6 +4,9 @@
   import path from 'path';
 
   export default defineConfig({
+    // Use a relative base so the built site works when served from GitHub Pages
+    // (it will work whether served from a repo subpath or a custom domain).
+    base: './',
     plugins: [react()],
     resolve: {
       extensions: ['.js', '.jsx', '.ts', '.tsx', '.json'],
